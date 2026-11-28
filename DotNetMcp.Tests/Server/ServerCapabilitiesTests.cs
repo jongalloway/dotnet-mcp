@@ -261,11 +261,13 @@ public class ServerCapabilitiesTests
         Assert.True(completions);
     }
 
-    [Fact]
-    public async Task DotnetServerCapabilities_JsonSchema_MatchesExpectedStructure()
+    [Theory]
+    [InlineData("2026-11-09", "net10.0")]
+    [InlineData("2026-11-10", "net11.0")]
+    public async Task DotnetServerCapabilities_JsonSchema_MatchesExpectedStructure(string date, string recommended)
     {
         // Act
-        var result = (await _tools.DotnetServerCapabilities()).GetText();
+        var result = (await _tools.DotnetServerCapabilitiesCoreAsync(asOf: DateOnly.Parse(date))).GetText();
 
         // Deserialize to the actual ServerCapabilities object to verify schema
         var capabilities = JsonSerializer.Deserialize<ServerCapabilities>(result, new JsonSerializerOptions
@@ -290,7 +292,7 @@ public class ServerCapabilitiesTests
         Assert.True(capabilities.Supports.Completions);
         Assert.NotNull(capabilities.SdkVersions);
         Assert.NotEmpty(capabilities.SdkVersions.Installed);
-        Assert.Equal("net10.0", capabilities.SdkVersions.Recommended);
+        Assert.Equal(recommended, capabilities.SdkVersions.Recommended);
         Assert.Equal("net10.0", capabilities.SdkVersions.Lts);
     }
 
