@@ -25,12 +25,12 @@ Native and managed tool/resource/prompt discovery, all nine MSBuild operations, 
 
 ### MCP hosting and protocol
 
-- **ModelContextProtocol** (v2.3.0): stdio hosting, tool discovery, MRTR, resources, prompts, and legacy-client compatibility.
-- **ModelContextProtocol.Extensions.Tasks** (v2.3.0): `WithTasks`, `IMcpTaskStore`, and `InMemoryMcpTaskStore` in the extension namespace. Hosting passes one process-local in-memory store to `WithTasks`; tool handlers and capability reporting do not inject the store. Task records do not survive a server restart.
-- **ModelContextProtocol.Extensions.Apps** (v2.3.0): `WithMcpApps` registration and MCP Apps tool/resource metadata. See [MCP Apps](mcp-apps.md) for the UI resource contract.
+- **ModelContextProtocol** (v2.4.0): stdio hosting, tool discovery, MRTR, resources, prompts, and legacy-client compatibility.
+- **ModelContextProtocol.Extensions.Tasks** (v2.4.0): `WithTasks`, `IMcpTaskStore`, and `InMemoryMcpTaskStore` in the extension namespace. Hosting passes one process-local in-memory store to `WithTasks`; tool handlers and capability reporting do not inject the store. Task records do not survive a server restart.
+- **ModelContextProtocol.Extensions.Apps** (v2.4.0): `WithMcpApps` registration and MCP Apps tool/resource metadata. See [MCP Apps](mcp-apps.md) for the UI resource contract.
 - **Microsoft.AgentGovernance.Extensions.ModelContextProtocol** (v5.0.0): opt-in policy enforcement and response sanitization. See [governance configuration](mcp-governance.md) for its fail-closed startup restriction on the current catalog.
 
-The SDK 2.0 migration adopted MCP 2026-07-28; the current hosting and extension packages are 2.3.0. These are MCP SDK versions, not .NET SDK versions.
+The SDK 2.0 migration adopted MCP 2026-07-28; the current hosting and extension packages are 2.4.0. These are MCP SDK versions, not .NET SDK versions.
 
 Tasks require MCP 2026-07-28 and `io.modelcontextprotocol/tasks` opt-in on each request. Earlier clients use ordinary inline calls, not the removed experimental Tasks API. Task cancellation flows through the tool filter to command execution, workspace Roots discovery, Sampling, and pending confirmation. Cancellation interrupts input waits instead of entering their normal best-effort fallbacks.
 

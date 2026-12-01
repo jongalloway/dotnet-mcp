@@ -6,7 +6,7 @@
 
 This document covers how to implement MCP Apps in a **C# / .NET MCP server** using the `ModelContextProtocol` NuGet SDK, with VS Code as the host.
 
-The server uses `ModelContextProtocol.Extensions.Apps`, pinned to the same version as `ModelContextProtocol` (currently 2.3.0). Its typed APIs remain **experimental** under diagnostic `MCPEXP003` and may change before the specification finalizes. Suppress that diagnostic only around deliberate Apps API use, not project-wide.
+The server uses `ModelContextProtocol.Extensions.Apps`, pinned to the same version as `ModelContextProtocol` (currently 2.4.0). Its typed APIs remain **experimental** under diagnostic `MCPEXP003` and may change before the specification finalizes. Suppress that diagnostic only around deliberate Apps API use, not project-wide.
 
 ## Architecture
 
@@ -350,7 +350,7 @@ public async Task DotnetSdk_Meta_Ui_ShouldHaveBothFormats()
 ## References
 
 - [MCP Apps (ext-apps) repository](https://github.com/modelcontextprotocol/ext-apps)
-- [C# SDK MCP Apps extension source](https://github.com/modelcontextprotocol/csharp-sdk/tree/v2.3.0/src/ModelContextProtocol.Extensions.Apps)
+- [C# SDK MCP Apps extension source](https://github.com/modelcontextprotocol/csharp-sdk/tree/v2.4.0/src/ModelContextProtocol.Extensions.Apps)
 - [SEP-1865 specification](https://github.com/anthropics/anthropic-cookbook/blob/main/misc/sep-1865-mcp-apps.md)
 - [VS Code MCP Apps docs](https://code.visualstudio.com/docs/copilot/chat/mcp-servers#_mcp-server-apps)
 - [basic-vue reference server](https://www.npmjs.com/package/@anthropic-ai/mcp-server-basic-vue) — minimal working TypeScript example

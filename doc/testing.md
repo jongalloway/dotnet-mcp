@@ -206,7 +206,7 @@ dotnet test --solution DotNetMcp.slnx -c Release
 
 ## MCP SDK compatibility checks
 
-Both projects use matching MCP SDK and extension versions. The SDK 2.x compatibility matrix remains applicable to the current 2.3.0 packages; do not restore the removed experimental Tasks API or change legacy application error annotations to match native wire errors.
+Both projects use matching MCP SDK and extension versions. The SDK 2.x compatibility matrix remains applicable to the current 2.4.0 packages; do not restore the removed experimental Tasks API or change legacy application error annotations to match native wire errors.
 
 Run the focused protocol matrix:
 

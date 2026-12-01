@@ -38,7 +38,7 @@ These four hints are explicitly emitted by production `tools/list` on both suppo
 | `dotnet_server_capabilities`, `dotnet_server_info` | true | false | true | false | Query local SDK/server metadata, without project execution or configuration changes. |
 | `dotnet_sdk_query`, `dotnet_project_query`, `dotnet_server_metrics_query` | true | false | true | false | Restricted metadata/snapshot actions described below. |
 
-SDK 2.3.0 keeps nullable backing fields for attribute hints. Before explicit annotation of the mixed tools, their wire definitions emitted `destructiveHint: true` but **omitted** the other three hints. An omitted hint is not a serialized false. The protocol's effective defaults are:
+MCP SDK 2.x keeps nullable backing fields for attribute hints. Before explicit annotation of the mixed tools, their wire definitions emitted `destructiveHint: true` but **omitted** the other three hints. An omitted hint is not a serialized false. The protocol's effective defaults are:
 
 | Hint | Default when omitted |
 |------|----------------------|
