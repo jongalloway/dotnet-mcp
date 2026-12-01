@@ -1,6 +1,6 @@
 # MCP SDK Compatibility
 
-This page retains its historical filename for existing links. The current server uses **ModelContextProtocol 2.3.0** and **ModelContextProtocol.Extensions.Tasks 2.3.0**, targeting .NET 10 and stdio transport.
+This page retains its historical filename for existing links. The current server uses **ModelContextProtocol 2.4.0** and **ModelContextProtocol.Extensions.Tasks 2.4.0**, targeting .NET 10 and .NET 11 with stdio transport.
 
 The SDK 2.0 migration to MCP 2026-07-28 supersedes the former SDK 1.1 guidance, including its experimental Tasks API and task-store workaround. This page documents the current 2.x implementation; historical changelog entries still describe the behavior of their original releases.
 
