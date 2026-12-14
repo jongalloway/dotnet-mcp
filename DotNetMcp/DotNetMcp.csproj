@@ -83,19 +83,19 @@
     <PackageReference Include="Microsoft.Build" Version="18.9.6" Condition="'$(PublishAot)' != 'true'" />
     <PackageReference Include="Microsoft.Build.Utilities.Core" Version="18.9.6" Condition="'$(PublishAot)' != 'true'" />
     <!-- MSBuild's framework property functions require a newer assembly than TemplateEngine brings in. -->
-    <PackageReference Include="NuGet.Frameworks" Version="8.0.0" />
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-    <PackageReference Include="Microsoft.TemplateEngine.Abstractions" Version="11.0.100" />
-    <PackageReference Include="Microsoft.TemplateEngine.Edge" Version="11.0.100" Condition="'$(PublishAot)' != 'true'" />
+    <PackageReference Include="NuGet.Frameworks" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+    <PackageReference Include="Microsoft.TemplateEngine.Abstractions" Version="11.0.101" />
+    <PackageReference Include="Microsoft.TemplateEngine.Edge" Version="11.0.101" Condition="'$(PublishAot)' != 'true'" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
     <PackageReference Include="Microsoft.Build" Version="18.12.2" Condition="'$(PublishAot)' != 'true'" />
     <PackageReference Include="Microsoft.Build.Utilities.Core" Version="18.12.2" Condition="'$(PublishAot)' != 'true'" />
-    <PackageReference Include="NuGet.Frameworks" Version="8.0.0" />
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-    <PackageReference Include="Microsoft.TemplateEngine.Abstractions" Version="11.0.100" />
-    <PackageReference Include="Microsoft.TemplateEngine.Edge" Version="11.0.100" Condition="'$(PublishAot)' != 'true'" />
+    <PackageReference Include="NuGet.Frameworks" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+    <PackageReference Include="Microsoft.TemplateEngine.Abstractions" Version="11.0.101" />
+    <PackageReference Include="Microsoft.TemplateEngine.Edge" Version="11.0.101" Condition="'$(PublishAot)' != 'true'" />
   </ItemGroup>
 
   <!-- Update server.json with current version before packing -->
